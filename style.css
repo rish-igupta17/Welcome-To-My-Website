@@ -1,0 +1,28 @@
+body{
+    text-align: center;
+}
+video{
+    display:block;
+    margin: 20px auto;
+}
+
+.one{
+    color: blue;
+    font-size: 35px;
+}
+.two{
+    color: orange;
+    font-size: 34px;
+}
+.three{
+    color: red;
+    font-size: 30px;
+}
+.four{
+        color: forestgreen;
+        font-size: 22px;
+    }
+ p{
+        color: blueviolet;
+        font-size:18px ;
+    }
